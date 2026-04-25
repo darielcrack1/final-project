@@ -1,0 +1,31 @@
+@model CasaRetiro.Domain.Habitacion
+
+<h2>Eliminar Habitación</h2>
+
+<div class="alert alert-danger">
+    ¿Seguro que deseas eliminar esta habitación?
+</div>
+
+<p>
+    <strong>Número:</strong> @Model.Numero
+</p>
+
+<p>
+    <strong>Capacidad:</strong> @Model.Capacidad
+</p>
+
+<form asp-action="Eliminar" method="post">
+
+    <input type="hidden" asp-for="Id" />
+
+    <button type="submit"
+            class="btn btn-danger">
+        Eliminar
+    </button>
+
+    <a asp-action="Index"
+       class="btn btn-secondary">
+       Cancelar
+    </a>
+
+</form>

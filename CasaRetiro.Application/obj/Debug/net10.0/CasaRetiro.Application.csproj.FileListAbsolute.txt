@@ -1,0 +1,16 @@
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Application\bin\Debug\net10.0\CasaRetiro.Application.deps.json
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Application\bin\Debug\net10.0\CasaRetiro.Application.dll
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Application\bin\Debug\net10.0\CasaRetiro.Application.pdb
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Application\bin\Debug\net10.0\CasaRetiro.Domain.dll
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Application\bin\Debug\net10.0\CasaRetiro.Domain.pdb
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Application\obj\Debug\net10.0\CasaRetiro.Application.csproj.AssemblyReference.cache
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Application\obj\Debug\net10.0\CasaRetiro.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Application\obj\Debug\net10.0\CasaRetiro.Application.AssemblyInfoInputs.cache
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Application\obj\Debug\net10.0\CasaRetiro.Application.AssemblyInfo.cs
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Application\obj\Debug\net10.0\CasaRetiro.Application.csproj.CoreCompileInputs.cache
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Application\obj\Debug\net10.0\CasaRetiro.Application.sourcelink.json
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Application\obj\Debug\net10.0\CasaReti.C8ECA861.Up2Date
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Application\obj\Debug\net10.0\CasaRetiro.Application.dll
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Application\obj\Debug\net10.0\refint\CasaRetiro.Application.dll
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Application\obj\Debug\net10.0\CasaRetiro.Application.pdb
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Application\obj\Debug\net10.0\ref\CasaRetiro.Application.dll

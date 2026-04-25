@@ -1,0 +1,6 @@
+@CasaRetiro.API_HostAddress = http://localhost:5048
+
+GET {{CasaRetiro.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

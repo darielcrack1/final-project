@@ -1,0 +1,50 @@
+@model List<CasaRetiro.Domain.Habitacion>
+
+@{
+    ViewData["Title"] = "Habitaciones";
+}
+
+<h1>Lista de Habitaciones</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">
+        Nueva Habitación
+    </a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Número</th>
+            <th>Capacidad</th>
+            <th>Disponible</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+@foreach (var item in Model)
+{
+    <tr>
+        <td>@item.Id</td>
+        <td>@item.Numero</td>
+        <td>@item.Capacidad</td>
+        <td>@(item.Disponible ? "Sí" : "No")</td>
+        <td>
+            <a asp-action="Edit"
+               asp-route-id="@item.Id"
+               class="btn btn-warning">
+                Editar
+            </a>
+
+            <a asp-action="Delete"
+               asp-route-id="@item.Id"
+               class="btn btn-danger">
+                Eliminar
+            </a>
+        </td>
+    </tr>
+}
+    </tbody>
+</table>

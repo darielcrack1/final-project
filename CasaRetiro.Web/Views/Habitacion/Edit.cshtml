@@ -1,0 +1,36 @@
+@model CasaRetiro.Domain.Habitacion
+
+<h2>Editar Habitación</h2>
+
+<form asp-action="Edit" method="post">
+
+    <input type="hidden" asp-for="Id" />
+
+    <label>Número:</label>
+    <input asp-for="Numero" class="form-control"/>
+
+    <br />
+
+    <label>Capacidad:</label>
+    <input asp-for="Capacidad" class="form-control"/>
+
+    <br />
+
+    <label>Disponible:</label>
+
+    <select asp-for="Disponible" class="form-control">
+        <option value="true">Sí</option>
+        <option value="false">No</option>
+    </select>
+
+    <br /><br />
+
+    <button type="submit" class="btn btn-warning">
+        Guardar Cambios
+    </button>
+
+    <a asp-action="Index" class="btn btn-secondary">
+        Cancelar
+    </a>
+
+</form>

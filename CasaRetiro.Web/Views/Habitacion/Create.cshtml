@@ -1,0 +1,29 @@
+@model CasaRetiro.Domain.Habitacion
+
+<h2>Nueva Habitación</h2>
+
+<form method="post">
+
+    <label>Número:</label>
+    <input type="text" name="Numero" />
+
+    <br /><br />
+
+    <label>Capacidad:</label>
+    <input type="number" name="Capacidad" />
+
+    <br /><br />
+
+    <label>Disponible:</label>
+    <select name="Disponible">
+        <option value="true">Sí</option>
+        <option value="false">No</option>
+    </select>
+
+    <br /><br />
+
+    <button type="submit">
+        Guardar
+    </button>
+
+</form>

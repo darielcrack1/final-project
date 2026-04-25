@@ -1,0 +1,57 @@
+@model CasaRetiro.Domain.Reserva
+
+@{
+    ViewData["Title"] = "Nueva Reserva";
+}
+
+<h2>Nueva Reserva</h2>
+
+@if (ViewBag.Error != null)
+{
+    <div class="alert alert-danger">
+        @ViewBag.Error
+    </div>
+}
+
+<form asp-action="Create" method="post">
+
+    <label>Huésped</label>
+    <select asp-for="HuespedId" class="form-control">
+        @foreach (var h in ViewBag.Huespedes)
+        {
+            <option value="@h.Id">@h.Nombre</option>
+        }
+    </select>
+
+    <br />
+
+    <label>Habitación</label>
+    <select asp-for="HabitacionId" class="form-control">
+        @foreach (var h in ViewBag.Habitaciones)
+        {
+            <option value="@h.Id">Habitación @h.Numero</option>
+        }
+    </select>
+
+    <br />
+
+    <label>Fecha Inicio</label>
+    <input asp-for="FechaInicio" type="date" class="form-control" />
+
+    <br />
+
+    <label>Fecha Fin</label>
+    <input asp-for="FechaFin" type="date" class="form-control" />
+
+    <br />
+
+    <label>Observaciones</label>
+    <textarea asp-for="Observaciones" class="form-control"></textarea>
+
+    <br /><br />
+
+    <button type="submit" class="btn btn-primary">
+        Guardar Reserva
+    </button>
+
+</form>

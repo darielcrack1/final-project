@@ -1,0 +1,12 @@
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Domain\bin\Debug\net10.0\CasaRetiro.Domain.deps.json
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Domain\bin\Debug\net10.0\CasaRetiro.Domain.dll
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Domain\bin\Debug\net10.0\CasaRetiro.Domain.pdb
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Domain\obj\Debug\net10.0\CasaRetiro.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Domain\obj\Debug\net10.0\CasaRetiro.Domain.AssemblyInfoInputs.cache
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Domain\obj\Debug\net10.0\CasaRetiro.Domain.AssemblyInfo.cs
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Domain\obj\Debug\net10.0\CasaRetiro.Domain.csproj.CoreCompileInputs.cache
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Domain\obj\Debug\net10.0\CasaRetiro.Domain.sourcelink.json
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Domain\obj\Debug\net10.0\CasaRetiro.Domain.dll
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Domain\obj\Debug\net10.0\refint\CasaRetiro.Domain.dll
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Domain\obj\Debug\net10.0\CasaRetiro.Domain.pdb
+C:\Users\darie\OneDrive\Documentos\final project\CasaRetiro.Domain\obj\Debug\net10.0\ref\CasaRetiro.Domain.dll

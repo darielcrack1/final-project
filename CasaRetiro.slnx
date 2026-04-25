@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CasaRetiro.API/CasaRetiro.API.csproj" />
+  <Project Path="CasaRetiro.Application/CasaRetiro.Application.csproj" />
+  <Project Path="CasaRetiro.Domain/CasaRetiro.Domain.csproj" />
+  <Project Path="CasaRetiro.Infrastructure/CasaRetiro.Infrastructure.csproj" />
+  <Project Path="CasaRetiro.Web/CasaRetiro.Web.csproj" />
+</Solution>

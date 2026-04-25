@@ -1,0 +1,12 @@
+@model CasaRetiro.Domain.Huesped
+
+<h2>Eliminar Huésped</h2>
+
+<p>¿Seguro que quieres eliminar a @Model.Nombre?</p>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>

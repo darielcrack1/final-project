@@ -1,0 +1,44 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="text-center">
+    <h1 class="display-4">🏡 Casa de Retiro</h1>
+    <p>Sistema de Gestión de Alojamiento</p>
+</div>
+
+<div class="row mt-5">
+
+    <!-- Huespedes -->
+    <div class="col-md-3">
+        <div class="card text-center p-3">
+            <h5>Huéspedes</h5>
+            <a asp-controller="Huesped" asp-action="Index" class="btn btn-primary">Ver</a>
+        </div>
+    </div>
+
+    <!-- Habitaciones -->
+    <div class="col-md-3">
+        <div class="card text-center p-3">
+            <h5>Habitaciones</h5>
+            <a asp-controller="Habitacion" asp-action="Index" class="btn btn-secondary">Ver</a>
+        </div>
+    </div>
+
+    <!-- Reservas -->
+    <div class="col-md-3">
+        <div class="card text-center p-3">
+            <h5>Reservas</h5>
+            <a asp-controller="Reserva" asp-action="Index" class="btn btn-success">Ver</a>
+        </div>
+    </div>
+
+    <!-- Actividades -->
+    <div class="col-md-3">
+        <div class="card text-center p-3">
+            <h5>Actividades</h5>
+            <a asp-controller="Actividad" asp-action="Index" class="btn btn-warning">Ver</a>
+        </div>
+    </div>
+
+</div>
